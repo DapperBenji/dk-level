@@ -4,7 +4,7 @@ Mark the Danish municipalities you have visited. Tap a municipality to score
 it, tap the map background to change the mood, and save the image to share
 your progress. Your progress is stored locally in the browser.
 
-Live app: https://dapperbenji.github.io/dk-level-clean/
+Live app: https://dapperbenji.github.io/dk-level/
 
 Inspired by the "travel level generator" apps following
 「中国制霸生成器」by 卜卜口 (@itorr):
