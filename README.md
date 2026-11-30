@@ -23,12 +23,12 @@ nothing else is map-specific.
 | Level | Danish | English | Points |
 | ----- | ------------------ | --------------- | ------ |
 | 5 | Boet her | Lived Here | 5 |
-| 4 | Opholdt her | Stayed Here | 4 |
-| 3 | Overnattet her | Visited Here | 3 |
-| 2 | Besøgt her | Stopped Here | 2 |
+| 4 | Overnattet her | Stayed Here | 4 |
+| 3 | Besøgt her | Visited Here | 3 |
+| 2 | Gjort stop her | Stopped Here | 2 |
 | 1 | Passeret her | Passed Here | 1 |
-| 0 (alt) | Ønsker at være her | Want to be Here | 0 |
-| 0 | Har aldrig været her | Never Been Here | 0 |
+| 0 (alt) | Vil gerne hertil | Want to be Here | 0 |
+| 0 | Aldrig været her | Never Been Here | 0 |
 
 ## Development
 

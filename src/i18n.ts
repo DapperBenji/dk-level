@@ -6,12 +6,12 @@ export const messages = {
   da: {
     legend: {
       '5': 'Boet her',
-      '4': 'Opholdt her',
-      '3': 'Overnattet her',
-      '2': 'Besøgt her',
+      '4': 'Overnattet her',
+      '3': 'Besøgt her',
+      '2': 'Gjort stop her',
       '1': 'Passeret her',
-      alt: 'Ønsker at være her',
-      '0': 'Har aldrig været her'
+      alt: 'Vil gerne hertil',
+      '0': 'Aldrig været her'
     },
     saveImage: 'Gem billede',
     close: 'Luk',
