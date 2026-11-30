@@ -32,17 +32,12 @@ svg.map {
   pointer-events: none;
 }
 
+/* Region geometry/strokes live inside the SVG (see src/lib/map.ts) so the
+ * exported image keeps them. Here we only enable pointer interaction:
+ * the svg root disables pointer events so background taps fall through. */
 #Municipalities polygon,
 #Municipalities path,
 #Municipalities polyline {
-  fill-rule: evenodd;
-  clip-rule: evenodd;
-  fill: #fff;
-  stroke: #000;
-  stroke-width: 2px;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-miterlimit: 10;
   cursor: pointer;
   pointer-events: auto;
 }

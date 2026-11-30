@@ -96,7 +96,26 @@ export const artworkCss: string = svgRoot.querySelector('defs')?.textContent ?? 
 // that are not available everywhere; route all map text through the embedded
 // "slice" font so the on-screen map and the exported image match.
 const sliceFontFamily = `slice, 'Lucida Sans', 'Trebuchet MS', sans-serif`
+
+// Region styling lives inside the SVG itself (not in the app stylesheet) on
+// purpose: the exported image is a standalone SVG, and a CSS `fill` rule in
+// the app would out-cascade the reactive `fill` presentation attributes that
+// carry the selected levels.
 export const mapCss: string = `${artworkCss}
+#Municipalities polygon,
+#Municipalities path,
+#Municipalities polyline {
+  fill-rule: evenodd;
+  clip-rule: evenodd;
+  stroke: #000;
+  stroke-width: 2px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+}
+svg.hide-labels #Labels {
+  display: none;
+}
 text, tspan {
   font-family: ${sliceFontFamily} !important;
   font-weight: 400 !important;

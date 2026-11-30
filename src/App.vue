@@ -78,6 +78,18 @@ function randomBackground(event: MouseEvent) {
   backgroundColor.value = `#${[r, g, b].map((v) => v.toString(16)).join('')}`
 }
 
+// --- labels ----------------------------------------------------------------------
+
+const LABELS_KEY = 'dk-level-labels'
+const labelsVisible = ref(localStorage.getItem(LABELS_KEY) !== 'off')
+watch(labelsVisible, (visible) => {
+  localStorage.setItem(LABELS_KEY, visible ? 'on' : 'off')
+})
+
+function toggleLabels() {
+  labelsVisible.value = !labelsVisible.value
+}
+
 // --- language ----------------------------------------------------------------------
 
 function toggleLocale() {
@@ -126,7 +138,13 @@ onMounted(() => {
 
 <template>
   <div class="app" @click="randomBackground">
-    <DkMap ref="map" :levels="levels" :title="title" @select="onRegionSelect" />
+    <DkMap
+      ref="map"
+      :levels="levels"
+      :title="title"
+      :labels-visible="labelsVisible"
+      @select="onRegionSelect"
+    />
     <LevelPopup
       v-if="popup"
       :region="popup.id"
@@ -138,7 +156,8 @@ onMounted(() => {
       <a :href="REPO_URL" target="_blank" rel="noopener">
         <span>GitHub</span>
       </a>
-      <a class="btn" @click="toggleLocale">{{ t('languageName') }}</a>
+      <a class="btn" :class="{ muted: !labelsVisible }" @click="toggleLocale">{{ t('languageName') }}</a>
+      <a class="btn" :class="{ muted: !labelsVisible }" @click="toggleLabels">{{ t('labels') }}</a>
       <a class="btn" @click="onSaveImage">{{ t('saveImage') }}</a>
     </footer>
     <OutputModal v-if="outputUrl" :url="outputUrl" @close="outputUrl = null" />
@@ -148,5 +167,9 @@ onMounted(() => {
 <style scoped>
 .app {
   height: 100%;
+}
+
+.muted {
+  opacity: 0.55;
 }
 </style>

@@ -15,6 +15,7 @@ import { fillFor, type RegionState } from '../lib/levels'
 const props = defineProps<{
   levels: Record<string, RegionState>
   title: string
+  labelsVisible: boolean
 }>()
 
 const emit = defineEmits<{
@@ -35,19 +36,17 @@ const fillOf = (id: string) => fillFor(props.levels[id])
 </script>
 
 <template>
-  <svg ref="svgEl" class="map" :viewBox="viewBox" xmlns="http://www.w3.org/2000/svg">
+  <svg
+    ref="svgEl"
+    class="map"
+    :class="{ 'hide-labels': !labelsVisible }"
+    :viewBox="viewBox"
+    xmlns="http://www.w3.org/2000/svg"
+  >
     <defs v-html="defsHtml"></defs>
-    <g v-html="decorationsHtml"></g>
-    <text id="DK_Level_0" :class="titleDef.class ?? undefined" :transform="titleDef.transform">{{
-      title
-    }}</text>
-    <text
-      v-for="(label, i) in legendTexts"
-      :key="i"
-      :class="label.class ?? undefined"
-      :transform="label.transform"
-      ><tspan x="0" y="0">{{ t(`legend.${legendKeys[i]}`) }}</tspan></text
-    >
+    <!-- Municipalities are painted first, exactly like in the artwork
+         (dk.svg's "Layer_2" comes before "Layer_1-2"), so the region labels
+         and frames stay on top of the colored areas. -->
     <g id="Municipalities">
       <template v-for="m in municipalities" :key="m.id">
         <g
@@ -73,5 +72,16 @@ const fillOf = (id: string) => fillFor(props.levels[id])
         />
       </template>
     </g>
+    <g v-html="decorationsHtml"></g>
+    <text id="DK_Level_0" :class="titleDef.class ?? undefined" :transform="titleDef.transform">{{
+      title
+    }}</text>
+    <text
+      v-for="(label, i) in legendTexts"
+      :key="i"
+      :class="label.class ?? undefined"
+      :transform="label.transform"
+      ><tspan x="0" y="0">{{ t(`legend.${legendKeys[i]}`) }}</tspan></text
+    >
   </svg>
 </template>

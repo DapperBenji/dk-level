@@ -15,6 +15,7 @@ export const messages = {
     },
     saveImage: 'Gem billede',
     close: 'Luk',
+    labels: 'Etiketter',
     holdToSave: 'Hold billedet nede for at gemme på mobil',
     retryHint: 'Hvis teksterne mangler, så prøv at gemme igen',
     languageName: 'Dansk'
@@ -31,6 +32,7 @@ export const messages = {
     },
     saveImage: 'Save Image',
     close: 'Close',
+    labels: 'Labels',
     holdToSave: 'Press and hold to save on mobile devices',
     retryHint: 'If texts are missing, close and try to save again',
     languageName: 'English'
