@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { nextTick, ref, watch } from 'vue'
+import { nextTick, onMounted, ref, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { LEVEL_OPTIONS, type LevelOption } from '../lib/levels'
 
@@ -33,7 +33,10 @@ async function place() {
   top.value = Math.max(spacing, Math.min(top.value - height / 2, window.innerHeight - height - spacing))
 }
 
-watch(() => [props.region, props.x, props.y], place, { immediate: true })
+// The popup component is re-created on every open (v-if), so placing must run
+// after mount; the watch only covers switching regions while already open.
+onMounted(place)
+watch(() => [props.region, props.x, props.y], place)
 </script>
 
 <template>

@@ -39,15 +39,19 @@ function toShape(el: Element): ShapeDef {
 // --- municipalities ---------------------------------------------------------
 // dk.svg keeps all 98 municipalities as the children of the layer "Layer_2".
 // Multi-part municipalities (islands, bays) are wrapped in a <g>; the group's
-// id is the municipality name.
+// id is the municipality name. Leading underscores in the artwork (e.g.
+// "_Ærø", used to keep SVG ids starting with a letter-safe character in some
+// editors) are stripped: the id doubles as the display name in the popup.
+const cleanId = (raw: string): string => raw.replace(/^_+/, '')
+
 const municipalitiesLayer = byId('Layer_2')
 export const municipalities: MunicipalityDef[] = Array.from(
   municipalitiesLayer.children
 ).map((el) => {
   if (el.tagName === 'g') {
-    return { id: el.id, shapes: Array.from(el.children).map(toShape) }
+    return { id: cleanId(el.id), shapes: Array.from(el.children).map(toShape) }
   }
-  return { id: el.id, shapes: [toShape(el)] }
+  return { id: cleanId(el.id), shapes: [toShape(el)] }
 })
 
 export const municipalityIds: string[] = municipalities.map((m) => m.id)
