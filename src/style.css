@@ -1,0 +1,212 @@
+/* Adapted from the original china-ex / us-level "document.css". */
+
+html {
+  font: 18px/40px slice, 'Lucida Sans', 'Trebuchet MS', sans-serif;
+  background-color: #c5f9cb;
+  color: #111;
+}
+
+body {
+  margin: 0;
+}
+
+html,
+body,
+#app {
+  height: 100%;
+  overflow: hidden;
+}
+
+a {
+  color: #111;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+/* --- map ------------------------------------------------------------------ */
+
+svg.map {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+#Municipalities polygon,
+#Municipalities path,
+#Municipalities polyline {
+  fill-rule: evenodd;
+  clip-rule: evenodd;
+  fill: #fff;
+  stroke: #000;
+  stroke-width: 2px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-miterlimit: 10;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+/* --- buttons and footer ---------------------------------------------------- */
+
+.btn {
+  background: #fff;
+  box-shadow: 0 0 0 4px #111;
+  border-radius: 3px;
+}
+
+footer {
+  position: absolute;
+  right: 0;
+  bottom: env(safe-area-inset-bottom, 0);
+  margin: 16px;
+  font-size: 16px;
+  line-height: 24px;
+  transition: opacity 1s ease;
+  z-index: 2;
+}
+
+footer a {
+  float: left;
+  padding: 8px 8px;
+  margin-left: 4px;
+}
+
+footer a.btn {
+  margin-left: 10px;
+}
+
+html[data-loading] footer {
+  pointer-events: none;
+  opacity: 0;
+}
+
+/* --- level popup ------------------------------------------------------------ */
+
+.level-popup {
+  position: fixed;
+  z-index: 3;
+  background: #fff;
+  width: 250px;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 3px 6px 0 rgba(0, 0, 0, 0.1);
+  border: 4px solid #000;
+  text-align: center;
+}
+
+.level-popup h2 {
+  margin: 0;
+  font-weight: normal;
+  font-size: 26px;
+  line-height: 40px;
+  cursor: default;
+}
+
+.level-popup a {
+  line-height: 24px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.level-popup h2,
+.level-popup a {
+  display: block;
+  padding: 4px 10px;
+}
+
+.level-popup a[data-level='5'] {
+  background: #ff7e7e;
+}
+.level-popup a[data-level='4'] {
+  background: #ffb57e;
+}
+.level-popup a[data-level='3'] {
+  background: #ffe57e;
+}
+.level-popup a[data-level='2'] {
+  background: #a8ffbe;
+}
+.level-popup a[data-level='1'] {
+  background: #88aeff;
+}
+.level-popup a[data-level='0'][data-alt] {
+  background: #d6beff;
+}
+
+/* --- output modal ------------------------------------------------------------ */
+
+.output-modal {
+  display: flex;
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 4;
+  background: #fff;
+  text-align: center;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+}
+
+.output-modal img {
+  display: block;
+  width: 480px;
+  height: 480px;
+  margin: 0 auto;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.output-modal .btn {
+  padding: 8px 12px;
+  box-shadow: 0 0 0 2px #111;
+}
+
+.output-modal p {
+  margin: 8px 0;
+}
+
+/* --- small screens ------------------------------------------------------------ */
+
+@media (max-width: 800px), (max-height: 800px) {
+  html {
+    font-size: 14px;
+  }
+  footer {
+    font-size: 16px;
+    line-height: 24px;
+    margin: 10px;
+  }
+  footer a {
+    padding: 6px 8px;
+  }
+  .btn {
+    box-shadow: 0 0 0 2px #111;
+  }
+  .level-popup {
+    width: 150px;
+    border-width: 2px;
+  }
+  .level-popup h2 {
+    font-size: 12px;
+    line-height: 30px;
+  }
+  .level-popup a {
+    font-size: 14px;
+    line-height: 18px;
+  }
+}
+
+@media (max-width: 480px) and (min-height: 600px) {
+  footer {
+    bottom: 50px;
+  }
+  .output-modal img {
+    width: 100vw;
+    height: 100vw;
+  }
+}

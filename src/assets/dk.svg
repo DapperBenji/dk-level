@@ -1,0 +1,367 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1618 1249">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        stroke: #000;
+        stroke-width: 2px;
+      }
+
+      .cls-1, .cls-5, .cls-4 {
+        fill: none;
+      }
+
+      .cls-2, .cls-3, .cls-6 {
+        fill: #fff;
+      }
+
+      .cls-7 {
+        font-size: 15px;
+      }
+
+      .cls-7, .cls-8, .cls-9, .cls-10, .cls-11 {
+        fill: #000;
+        isolation: isolate;
+      }
+
+      .cls-7, .cls-9, .cls-10, .cls-11 {
+        font-family: LucidaSans-Demi, 'Lucida Sans';
+        font-weight: 300;
+      }
+
+      .cls-8 {
+        font-family: ArialRoundedMTBold, 'Arial Rounded MT Bold';
+      }
+
+      .cls-8, .cls-11 {
+        font-size: 18px;
+      }
+
+      .cls-5, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16, .cls-6, .cls-17 {
+        stroke-width: 0px;
+      }
+
+      .cls-3, .cls-4 {
+        stroke-linejoin: round;
+      }
+
+      .cls-12 {
+        fill: #d6beff;
+      }
+
+      .cls-13 {
+        fill: #ffb57e;
+      }
+
+      .cls-9 {
+        font-size: 72px;
+      }
+
+      .cls-14 {
+        fill: #ffe57e;
+      }
+
+      .cls-10 {
+        font-size: 16px;
+      }
+
+      .cls-15 {
+        fill: #ff7e7e;
+      }
+
+      .cls-16 {
+        fill: #a8ffbe;
+      }
+
+      .cls-17 {
+        fill: #88aeff;
+      }
+    </style>
+  </defs>
+  <g id="Layer_2" data-name="Layer 2">
+    <polygon id="Odsherred" class="cls-3" points="970.5 818.9 955.5 803.8 964.8 770.6 989.5 764 986.8 733 963 730.3 936 714.8 945.3 712.1 991.4 726.4 1019.9 731.7 1041.1 719.3 1034.8 729.9 1037.6 745 1020.8 740 1018.9 754.7 1035.5 776.8 1020.8 777.9 1009.7 792.9 991.7 796.3 970.5 818.9"/>
+    <polygon id="Lejre" class="cls-3" points="1057 869.9 1075.8 883.3 1088.7 882.3 1092.4 862.8 1112.4 861.1 1105 846.8 1094 849.5 1097.1 829 1083.9 825.3 1072.2 830.8 1083.9 805.7 1059.1 807.6 1042.8 832.5 1063.9 866.5 1057 869.9"/>
+    <polyline id="Roskilde" class="cls-3" points="1112.4 816.2 1106.8 830.8 1112.4 816.2 1108.7 792.2 1138.5 795.9 1141.9 811.4 1123.6 825.9 1123.6 851.5 1131.9 864.6 1115.3 868.2 1114.9 881.3 1088.7 882.3 1092.4 862.8 1112.4 861.1 1105 846.8 1094 849.5 1097.1 829 1106.8 830.8"/>
+    <polygon id="Solrød" class="cls-3" points="1115.3 868.2 1131.9 864.6 1141.9 866.4 1133.5 885.2 1114.9 881.3 1115.3 868.2"/>
+    <g id="Frederikssund">
+      <polygon class="cls-3" points="1086.2 798.4 1090.6 809.5 1101.8 792.2 1086.6 758.2 1090.6 740 1066.4 733.4 1078.6 752 1078 774.4 1063 772.9 1059.1 807.6 1083.9 805.7 1086.2 798.4"/>
+      <polygon class="cls-3" points="1133.7 769.8 1130.4 750.6 1115.1 753.9 1108.7 747.3 1097.9 753.5 1099.5 767.3 1108.7 792.2 1116.8 770.2 1133.7 769.8"/>
+    </g>
+    <polygon id="Fredensborg" class="cls-3" points="1167.5 690 1181.5 704 1198.1 709.8 1195.8 736.1 1176.8 743.5 1169.7 741.5 1157.1 702.4 1167.5 690"/>
+    <polygon id="Egedal" class="cls-3" points="1108.7 792.2 1116.8 770.2 1133.7 769.8 1152.2 771.5 1158.4 776.4 1145.9 796.1 1153.2 797.7 1160.6 809.5 1156.3 817 1141.9 811.4 1138.5 795.9 1108.7 792.2"/>
+    <polygon id="Hillerød" class="cls-3" points="1108.7 747.3 1115.1 753.9 1130.4 750.6 1133.7 769.8 1147.8 750.4 1169.7 741.5 1157.1 702.4 1114.9 721.4 1106.4 728.4 1108.7 747.3"/>
+    <polygon id="Helsingør" class="cls-3" points="1181.5 704 1167.5 690 1171.8 668 1191.1 668.4 1212.8 683.5 1198.1 709.8 1181.5 704"/>
+    <polygon id="Gribskov" class="cls-3" points="1157.1 702.4 1167.5 690 1171.8 668 1149.3 657.1 1133.7 656.4 1083.9 694.3 1114.9 721.4 1157.1 702.4"/>
+    <polygon id="Halsnæs" class="cls-3" points="1106.4 728.4 1114.9 721.4 1083.9 694.3 1053.7 721.4 1061.5 729.1 1084.7 719.5 1094.8 733.4 1097.9 753.5 1108.7 747.3 1106.4 728.4"/>
+    <polyline id="Hørsholm" class="cls-3" points="1354.9 62.6 1289.7 88 1265.4 81.2 1284.2 118.8 1313.4 133.8 1335.5 106.4 1387.8 131.1 1354.9 62.6 1289.7 88"/>
+    <g id="Tårnby">
+      <polygon id="Tårnby-2" data-name="Tårnby" class="cls-3" points="1432 390.4 1463.9 381.6 1493.1 434.4 1453.3 434.4 1435.6 471.8 1398.4 479.8 1371.3 427.6 1399.3 429.4 1428.4 409.5 1432 390.4"/>
+      <polygon id="Tårnby-3" data-name="Tårnby" class="cls-3" points="1566.5 421.6 1555 350.6 1527.6 372.7 1530.3 400 1566.5 421.6"/>
+    </g>
+    <polygon id="Rødovre" class="cls-3" points="1321 314.3 1290.4 311.7 1298.8 350.6 1294.4 362.5 1321 367.9 1332 369.2 1321 314.3"/>
+    <polygon id="Glostrup" class="cls-3" points="1257.5 362.5 1260.4 382.5 1294.4 362.5 1298.8 350.6 1290.4 311.7 1263.2 320.1 1272.3 350.6 1257.5 362.5"/>
+    <polygon id="Albertslund" class="cls-3" points="1223.2 381.6 1219.4 340.1 1234.2 314.3 1263.2 320.1 1272.3 350.6 1257.5 362.5 1260.4 382.5 1234.2 397.8 1223.2 381.6"/>
+    <polygon id="Gladsaxe" class="cls-3" points="1298.8 259.1 1282.3 256.8 1290 226.3 1327.6 228.5 1339.5 255 1361.6 288.2 1321 314.3 1298.8 259.1"/>
+    <polygon id="Herlev" class="cls-3" points="1290.4 311.7 1321 314.3 1298.8 259.1 1282.3 256.8 1262.3 257.3 1290.4 311.7"/>
+    <polygon id="Ballerup" class="cls-3" points="1183.8 268.4 1189.6 259.1 1262.3 257.3 1290.4 311.7 1263.2 320.1 1234.2 314.3 1208.8 273.9 1183.8 268.4"/>
+    <polygon id="Brøndby" class="cls-3" points="1321 389.1 1321 367.9 1294.4 362.5 1260.4 382.5 1289.6 429.4 1312.1 430.7 1302.4 409.5 1321 389.1"/>
+    <polyline id="Vallensbæk" class="cls-3" points="1290.4 427.1 1275 440.2 1240.9 407.7 1234.2 397.8 1260.4 382.5 1289.6 429.4"/>
+    <polygon id="Høje-Taastrup" class="cls-3" points="1107.3 370.6 1107.3 458.4 1145.2 456.3 1166.1 437.8 1155.6 409.5 1240.9 407.7 1223.2 381.6 1219.4 340.1 1170 320.9 1107.3 370.6"/>
+    <polygon id="Ishøj" class="cls-3" points="1208.1 432 1251.5 461.7 1275 440.2 1240.9 407.7 1155.6 409.5 1166.1 437.8 1193.1 442.6 1208.1 432"/>
+    <polygon id="Greve" class="cls-3" points="1170 509.4 1251.5 461.7 1208.1 432 1193.1 442.6 1166.1 437.8 1145.2 456.3 1107.3 458.4 1135.7 503.3 1170 509.4"/>
+    <polygon id="Furesø" class="cls-3" points="1290 226.3 1282.3 256.8 1189.6 259.1 1226.6 200.8 1205.4 184 1236.5 160.3 1239.1 138.7 1267.9 146.6 1296.6 178.2 1298.8 201.9 1290 226.3"/>
+    <polygon id="Allerød" class="cls-3" points="1190.3 111.7 1265.4 81.2 1284.2 118.8 1267.9 146.6 1239.1 138.7 1236.5 160.3 1205.4 184 1141.9 178.2 1190.3 111.7"/>
+    <polygon id="Hvidovre" class="cls-3" points="1321 367.9 1332 369.2 1364.3 401.4 1340 436.4 1312.1 430.7 1302.4 409.5 1321 389.1 1321 367.9"/>
+    <polygon id="Frederiksberg" class="cls-3" points="1343.5 341.8 1345.7 360.3 1371.3 362.5 1386.9 345.7 1367 321.8 1343.5 341.8"/>
+    <polygon id="Dragør" class="cls-3" points="1453.3 434.4 1493.1 434.4 1493.1 457.7 1471.2 462.1 1440 494.8 1398.4 479.8 1435.6 471.8 1453.3 434.4"/>
+    <g id="København">
+      <polygon id="København-2" data-name="København" class="cls-3" points="1428.4 409.5 1432 390.4 1463.9 381.6 1434.7 335.6 1371.3 427.6 1399.3 429.4 1428.4 409.5"/>
+      <path id="København-3" data-name="København" class="cls-3" d="M1321,314.3l40.7-26.1,17.7,6.6,26.5-9.3,3.5,50-45.2,65.9-32.3-32.3-10.9-54.8ZM1371.3,362.5l15.6-16.8-19.9-23.9-23.4,19.9,2.2,18.6,25.5,2.2Z"/>
+    </g>
+    <polygon id="Rudersdal" class="cls-3" points="1296.6 178.2 1267.9 146.6 1284.2 118.8 1313.4 133.8 1335.5 106.4 1387.8 131.1 1398.4 178.2 1298.8 201.9 1296.6 178.2"/>
+    <polygon id="Lyngby-Taarbæk" class="cls-3" points="1327.6 228.5 1290 226.3 1298.8 201.9 1398.4 178.2 1407.2 231.1 1369.2 228.5 1339.5 255 1327.6 228.5"/>
+    <polygon id="Gentofte" class="cls-3" points="1361.6 288.2 1339.5 255 1369.2 228.5 1407.2 231.1 1405.9 285.6 1379.4 294.8 1361.6 288.2"/>
+    <polygon id="Frederikshavn" class="cls-3" points="717.4 117.3 794.4 65.3 746.4 131.3 782.4 255.3 755.9 278.3 696.4 225.3 737.4 193.3 717.4 117.3"/>
+    <polygon id="Hjørring" class="cls-3" points="696.4 225.3 627.4 238.3 599.4 221.3 646.4 133.3 704.4 132.3 717.4 117.3 737.4 193.3 696.4 225.3"/>
+    <polygon id="Brønderslev" class="cls-3" points="627.4 238.3 622.9 266.8 643.4 276.3 741.4 321.3 755.9 278.3 696.4 225.3 627.4 238.3"/>
+    <polygon id="Jammerbugt" class="cls-3" points="485.4 346.3 476.4 290.3 564.4 285.3 599.4 221.3 627.4 238.3 622.9 266.8 643.4 276.3 613.4 318.3 547.3 342.3 485.4 346.3"/>
+    <polygon id="Thisted" class="cls-3" points="400.4 380.3 341.4 468.3 309.4 434.3 386.9 311.1 418.8 311.1 476.4 290.3 485.4 346.3 400.4 380.3"/>
+    <g id="Aalborg">
+      <polygon id="Nord_for_fjorden" data-name="Nord for fjorden" class="cls-3" points="741.4 321.3 731.4 363.3 676.4 323.3 613.4 318.3 643.4 276.3 741.4 321.3"/>
+      <polygon id="Syd_for_fjorden" data-name="Syd for fjorden" class="cls-3" points="589.4 400.3 539.4 351.4 590.4 356.3 613.4 332.3 674.4 332.3 727.4 370.6 711.4 414.3 613.4 363.3 589.4 400.3"/>
+    </g>
+    <polygon id="Rebild" class="cls-3" points="682.4 436.3 633.2 430.3 601.9 479.3 575.4 443.3 589.4 400.3 613.4 363.3 711.4 414.3 682.4 436.3"/>
+    <polygon id="Vesthimmerland" class="cls-3" points="575.4 443.3 595.8 471 509.6 468.5 501.9 378.2 539.4 351.4 589.4 400.3 575.4 443.3"/>
+    <polygon id="Morsø" class="cls-3" points="373.3 440.6 407.4 469.7 434.8 436.5 452.3 370.6 400.4 398.3 373.3 440.6"/>
+    <polygon id="Mariagerfjord" class="cls-3" points="633.2 430.3 682.4 436.3 711.4 414.3 732.6 455.2 617.5 522.2 564.9 470.1 595.8 471 601.9 479.3 633.2 430.3"/>
+    <polygon id="Randers" class="cls-3" points="636.5 511.1 638.1 582.6 715.1 569.2 745.5 481.4 732.6 455.2 636.5 511.1"/>
+    <polyline id="Viborg" class="cls-3" points="543.8 469.7 564.9 470.1 617.5 522.2 636.5 511.1 637 546.9 585.6 607.3 547.3 587.2 513.2 622.8 480.9 622.8 461.6 536.6 495.1 529.4 544.5 469.7"/>
+    <g id="Norddjurs">
+      <polygon id="Norddjurs-2" data-name="Norddjurs" class="cls-3" points="736.5 507.3 762 523.7 835.3 516.7 865.7 556.2 840.4 605 778.5 564.5 715.1 569.2 736.5 507.3"/>
+      <polygon id="Anholt" class="cls-3" points="973.1 446.3 1006.1 437 987.5 457.1 973.1 446.3"/>
+    </g>
+    <g id="Skive">
+      <polygon id="Skive-2" data-name="Skive" class="cls-3" points="525 493.3 500.8 486.6 480.9 512.4 468.8 493.8 494.6 468.3 487.4 430.8 462.6 419.5 406.9 498.8 415.7 520.2 439.4 507.2 461.6 536.6 495.1 529.4 525 493.3"/>
+      <polygon id="Fur" class="cls-3" points="471.2 392.4 471.2 410.2 483.9 415.6 487.4 392.4 471.2 392.4"/>
+    </g>
+    <polygon id="Holstebro" class="cls-3" points="439.4 507.2 415.7 520.2 402.4 557.8 318.1 580.6 320.2 607.3 283 589.8 280.9 618.7 335.1 634.7 469.8 573.1 461.6 536.6 439.4 507.2"/>
+    <polygon id="Struer" class="cls-3" points="370.9 513.7 390.4 483.2 364 449.6 347.4 473.1 362.5 513.7 347.4 572.7 402.4 557.8 409.1 539 370.9 513.7"/>
+    <polygon id="Lemvig" class="cls-3" points="362.5 513.7 300 474.5 282 557.8 318.1 580.6 347.4 572.7 362.5 513.7"/>
+    <path id="Ringkøbing-skjern" class="cls-3" d="M412.6,721.4l11.1-42.6-88.5-44.1-54.2-16,10.1,160.8,72.9,11.6,40.3-15,10.8,22.6,15.2-12,4.6-21.1-22.3-44.2ZM301.6,755.1l-6.2-70.1,30,3.9,11,63.5-34.8,2.7Z"/>
+    <polygon id="Herning" class="cls-3" points="423.7 678.8 335.1 634.7 469.8 573.1 480.9 622.8 502.1 700.1 465.7 755.1 434.8 765.5 412.6 721.4 423.7 678.8"/>
+    <polygon id="Læsø" class="cls-3" points="918.6 225.1 842 253.3 886.1 271.6 918.6 225.1"/>
+    <polygon id="Samsø" class="cls-3" points="821.9 760.3 804 798.8 785.5 800.4 786.2 764.8 798.6 755.1 777.7 721.4 821.9 760.3"/>
+    <polygon id="Aarhus" class="cls-3" points="688.4 636.8 707.3 591.8 745.5 612.5 714 656.8 726.4 704.9 684.5 718.8 692.3 688.9 662.4 664.6 667 634.6 688.4 636.8"/>
+    <polyline id="Syddjurs" class="cls-3" points="707.3 591.8 715.1 569.2 707.3 591.8 745.5 612.5 774.1 614.3 749.2 649.6 774.1 676.8 785.9 635.7 812.9 634.6 809.5 661.5 835.3 644 840.4 605 778.5 564.5 715.1 569.2"/>
+    <polygon id="Bornholm" class="cls-3" points="1508 680.7 1423.9 622.3 1414.1 694.9 1492 731.4 1508 680.7"/>
+    <polygon id="Odder" class="cls-3" points="726.4 747.7 711.4 773.5 677.7 759.9 684.5 718.8 726.4 704.9 726.4 747.7"/>
+    <polygon id="Ikast-Brande" class="cls-3" points="502.1 700.1 480.9 622.8 513.2 622.8 555.3 676.8 538 695.1 599.6 757.7 566.4 767.3 520.4 735.8 471.2 779.6 465.7 755.1 502.1 700.1"/>
+    <polygon id="Silkeborg" class="cls-3" points="513.2 622.8 555.3 676.8 538 695.1 566.4 724 637 653.8 622.1 614.3 585.6 607.3 547.3 587.2 513.2 622.8"/>
+    <polygon id="Favrskov" class="cls-3" points="715.1 569.2 638.1 582.6 637 546.9 585.6 607.3 622.1 614.3 637 653.8 667 634.6 688.4 636.8 715.1 569.2"/>
+    <polygon id="Skanderborg" class="cls-3" points="662.4 664.6 667 634.6 637 653.8 603 687.7 640.2 727.6 683.3 726.3 692.3 688.9 662.4 664.6"/>
+    <polygon id="Hedensted" class="cls-3" points="643.3 790 599.6 757.7 566.4 767.3 611.6 825.3 644.3 839.6 677.7 821 687.8 786.7 664.7 779.2 643.3 790"/>
+    <polyline id="Horsens" class="cls-3" points="603 687.7 566.4 724 599.6 757.7 643.3 790 664.7 779.2 648.4 770.4 677.7 759.9 683.3 726.3 640.2 727.6 603.8 688.9"/>
+    <polygon id="Varde" class="cls-3" points="441.3 854.2 415 883.4 325.2 863.8 308 877.4 319.4 908.8 272.9 883.4 291 779.5 363.9 791.1 404.2 776.1 441.3 854.2"/>
+    <polygon id="Billund" class="cls-4" points="506.8 861.1 480.9 771 471.2 779.6 465.7 755.1 434.9 765.6 430.3 786.7 415.1 798.7 441.3 854.2 506.8 861.1"/>
+    <polyline id="Fredericia" class="cls-3" points="617.5 896.1 589 896.1 584.7 870.6 606.2 859.6 611.7 868.8 644.6 860.4 615.5 896.1"/>
+    <polygon id="Vejle" class="cls-3" points="584.7 870.6 571 857.9 560.6 878.2 506.8 861.1 480.9 771 520.4 735.8 566.4 767.3 611.6 825.3 575.7 832.5 620.4 844.1 627.9 864.2 611.7 868.8 606.2 859.6 584.7 870.6"/>
+    <polygon id="Esbjerg" class="cls-2" points="415 883.4 435.9 917.3 450.2 1002.4 399.9 997.8 391 934.7 353.9 917.7 316.6 870.6 325.2 863.8 415 883.4"/>
+    <polygon id="Vejen" class="cls-3" points="441.3 854.2 415 883.4 435.9 917.3 444.6 968.8 500.7 978.4 527 951.7 511.4 923.1 530.4 904.9 523.6 866.5 506.8 861.1 441.3 854.2"/>
+    <polygon id="Fanø" class="cls-3" points="353.9 966.2 326 921.9 338.8 914 360.8 956 372.4 965.1 353.9 966.2"/>
+    <g id="Tønder">
+      <polygon id="Rømø" class="cls-3" points="366.6 1064 355 1051.6 363.1 1011.7 380.2 1016.4 374.4 1051.6 366.6 1064"/>
+      <polygon id="Tønder-2" data-name="Tønder" class="cls-3" points="492 1011.7 479.7 1003.2 455.7 1016.8 450.2 1002.4 399.9 997.8 387.9 1070.2 397.2 1125.5 467.3 1128.2 483.1 1071.7 513.8 1037.7 484.7 1029.1 492 1011.7"/>
+    </g>
+    <polygon id="Aabenraa" class="cls-3" points="598 1078.3 554.7 1075.2 586.8 1059.7 572.6 1034 524.6 1022.9 513.8 1037.7 483.1 1071.7 467.3 1128.2 533.7 1158.8 575.7 1135.6 560.6 1110 590.4 1100 598 1078.3"/>
+    <polygon id="Haderslev" class="cls-3" points="500.7 978.4 444.6 968.8 450.2 1002.4 455.7 1016.8 479.7 1003.2 492 1011.7 484.7 1029.1 513.8 1037.7 524.6 1022.9 572.6 1034 586.8 1014 608.9 1018.7 617.5 996.6 595.5 957.1 568.1 973.6 527 951.7 500.7 978.4"/>
+    <polygon id="Kolding" class="cls-3" points="571 857.9 560.6 878.2 523.6 866.5 530.4 904.9 511.4 923.1 527 951.7 568.1 973.6 595.5 957.1 591.1 932.4 613.2 920 603.2 907.2 565.8 904.5 589 896.1 584.7 870.6 571 857.9"/>
+    <g id="Sønderborg">
+      <polygon id="Als" class="cls-3" points="613.2 1082.7 634.5 1081.1 653.5 1105 630 1097.8 656.6 1136.9 690.2 1135.3 682.7 1097.8 624.2 1057.8 602.2 1069.8 613.2 1082.7"/>
+      <polygon id="Sundeved" class="cls-3" points="560.6 1110 575.7 1135.6 598 1122.8 628.7 1149.3 617.5 1122.8 633.5 1117.4 623.8 1097.8 598 1078.3 590.4 1100 560.6 1110"/>
+    </g>
+    <polygon id="Middelfart" class="cls-3" points="615.9 911.5 636 883.3 656.6 903.6 676.2 889.9 694.6 928.4 672.2 930.9 653.5 960.5 631.7 950.8 615.9 911.5"/>
+    <polygon id="Nordfyn" class="cls-3" points="718.9 935 737.7 913.6 766.1 913.6 780 885.7 739.3 854.1 676.2 889.9 694.6 928.4 718.9 935"/>
+    <polygon id="Assens" class="cls-3" points="694.6 928.4 718.9 935 712.8 950 737.7 968.6 706.7 991.8 718.9 1003.2 706.7 1020.4 656.6 1000.1 653.5 960.5 672.2 930.9 694.6 928.4"/>
+    <polygon id="Odense" class="cls-3" points="718.9 935 737.7 913.6 766.1 913.6 761.7 921.9 777.5 914 789.9 929.7 780 937.4 799.8 962.7 774.1 973.6 764 960.5 737.7 968.6 712.8 950 718.9 935"/>
+    <polygon id="Kerteminde" class="cls-3" points="777.5 914 805.3 899.6 802.2 857.9 829.1 900.3 811.3 914 829.1 929.7 807.5 950 815.1 960.5 799.8 962.7 780 937.4 789.9 929.7 777.5 914"/>
+    <polygon id="Nyborg" class="cls-3" points="829.1 929.7 854.4 962.7 841.7 961.6 851.8 1000.1 830.6 1016.4 797.1 988.8 815.1 960.5 807.5 950 829.1 929.7"/>
+    <polygon id="_Ærø" data-name="Ærø" class="cls-3" points="791.4 1137.9 769.1 1154.4 725.3 1101.4 766.1 1127.9 791.4 1137.9"/>
+    <polygon id="Langeland" class="cls-3" points="834.1 1129.2 827.2 1114.7 848 1088.1 877.1 1020.4 870.4 1081.9 831.7 1185.9 811.3 1146.2 834.1 1129.2"/>
+    <g id="Svendborg">
+      <polygon id="Svendborg-2" data-name="Svendborg" class="cls-3" points="823.2 1010.3 773.1 1025.9 754.2 1057.8 787 1072.9 811.3 1061.5 841.2 1051.2 851.8 1000.1 830.6 1016.4 823.2 1010.3"/>
+      <polygon id="Tåsinge" class="cls-3" points="807.5 1103.1 787 1081.9 811.3 1067.5 818.3 1089.1 807.5 1103.1"/>
+    </g>
+    <polygon id="Slagelse" class="cls-3" points="993.2 939.8 977.2 967.1 997.9 1002.6 948.3 1005.3 907 950 933.9 939.8 926.1 909.1 980.3 891.2 993.2 939.8"/>
+    <polygon id="Faaborg-Midtfyn" class="cls-3" points="737.7 968.6 764 960.5 774.1 973.6 799.8 962.7 815.1 960.5 797.1 988.8 823.2 1010.3 773.1 1025.9 754.2 1057.8 692.9 1054.7 712.8 1038 706.7 1020.4 718.9 1003.2 706.7 991.8 737.7 968.6"/>
+    <polygon id="Kalundborg" class="cls-3" points="951.4 879.1 980.3 875.7 959.1 842.7 970.5 818.9 955.5 803.8 859 808.6 903.9 832.5 873.7 838.3 920.4 876.2 926.1 909.1 980.3 891.2 951.4 879.1"/>
+    <polygon id="Sorø" class="cls-3" points="974.4 866.5 980.3 875.7 951.4 879.1 980.3 891.2 993.2 939.8 1031.4 926.2 1014.9 896.8 1026.8 869.9 999.4 859.2 974.4 866.5"/>
+    <polygon id="Holbæk" class="cls-3" points="999.4 859.2 974.4 866.5 959.1 842.7 970.5 818.9 991.7 796.3 1035.5 788 1041.7 803.8 1013.6 807.6 1050 811.4 1042.8 832.5 1063.9 866.5 1018.3 889 1026.8 869.9 999.4 859.2"/>
+    <polygon id="Næstved" class="cls-3" points="977.2 967.1 997.9 1002.6 1020.8 1011.8 1038.6 999.5 1038.6 1018.1 1057.2 1020.2 1070.4 1034.2 1099.5 1024 1112.4 1003.9 1064.9 964.6 1075.8 950 1031.4 926.2 993.2 939.8 977.2 967.1"/>
+    <polygon id="Ringsted" class="cls-3" points="1031.4 926.2 1014.9 896.8 1018.3 889 1057 869.9 1075.8 883.3 1088.7 933 1068.6 946.2 1031.4 926.2"/>
+    <g id="Vordingborg">
+      <polygon id="Vordingborg-2" data-name="Vordingborg" class="cls-3" points="1099.5 1024 1135 1027.2 1137.3 1038.4 1124.9 1043.8 1136.6 1070.9 1106 1088 1092.8 1073.3 1074.6 1072.5 1058.4 1051.2 1037.6 1030.7 1062.3 1025.6 1070.4 1034.2 1099.5 1024"/>
+      <polygon id="Møn" class="cls-3" points="1140.6 1082 1175.7 1074.7 1159.8 1070.2 1154.8 1051.2 1171 1061.8 1211.7 1072.4 1215.1 1089.1 1174.1 1084.9 1145.5 1114.7 1126.5 1101.4 1140.6 1082"/>
+    </g>
+    <polygon id="Lolland" class="cls-3" points="895.8 1120.1 920.4 1096.1 951.1 1096.1 1009.3 1141 1016.2 1202.9 992.9 1223.8 886.1 1156.5 920.4 1143.3 895.8 1120.1"/>
+    <polygon id="Faxe" class="cls-3" points="1075.8 950 1064.9 964.6 1112.4 1003.9 1117.3 1011.8 1138.9 987.3 1159.8 980.8 1149.3 948.2 1134.4 953.3 1121.3 936.2 1088.7 933 1068.6 946.2 1075.8 950"/>
+    <g id="Guldborgsund">
+      <polygon id="Falster" class="cls-3" points="1040.6 1103.3 1050 1091 1090.9 1096.1 1101.5 1110.4 1125.7 1113.5 1138.9 1131.7 1097.9 1192.1 1105 1236.6 1090.9 1228.9 1080.4 1195.4 1082.2 1172 1040.6 1103.3"/>
+      <polygon id="_Østlolland" data-name="Østlolland" class="cls-3" points="1029.7 1131.7 1025.9 1110.4 1046.8 1122 1075 1172 1063.8 1174.3 1075.4 1186.3 1066.5 1204.5 1040.2 1199.8 1016.2 1202.9 1009.3 1141 1029.7 1131.7"/>
+    </g>
+    <polygon id="Stevns" class="cls-3" points="1134.4 953.3 1121.3 936.2 1136.2 936.2 1145.9 918 1174.5 927.7 1189.6 941.7 1191.3 964.5 1174.5 981.5 1159.8 980.8 1149.3 948.2 1134.4 953.3"/>
+    <polygon id="Køge" class="cls-3" points="1088.7 933 1075.8 883.3 1114.9 881.3 1133.5 885.2 1133.9 908.2 1145.9 918 1136.2 936.2 1121.3 936.2 1088.7 933"/>
+  </g>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g id="Point_Legend" data-name="Point Legend">
+      <path class="cls-6" d="M39.1,1182.7h216.1c1.7,0,3,1.3,3,3v26c0,1.7-1.3,3-3,3H39.1c-1.7,0-3-1.3-3-3v-26c0-1.6,1.4-3,3-3Z"/>
+      <path class="cls-17" d="M39.1,1119.6h216.1c1.7,0,3,1.3,3,3v26c0,1.7-1.3,3-3,3H39.1c-1.7,0-3-1.3-3-3v-26c0-1.5,1.4-3,3-3Z"/>
+      <path class="cls-15" d="M39.1,991.6h216.1c1.7,0,3,1.3,3,3v26c0,1.7-1.3,3-3,3H39.1c-1.7,0-3-1.3-3-3v-26c0-1.5,1.4-3,3-3Z"/>
+      <path class="cls-16" d="M39.1,1087.6h216.1c1.7,0,3,1.3,3,3v26c0,1.7-1.3,3-3,3H39.1c-1.7,0-3-1.3-3-3v-26c0-1.5,1.4-3,3-3Z"/>
+      <path class="cls-13" d="M39.1,1023.6h216.1c1.7,0,3,1.3,3,3v26c0,1.7-1.3,3-3,3H39.1c-1.7,0-3-1.3-3-3v-26c0-1.5,1.4-3,3-3Z"/>
+      <path class="cls-12" d="M39.1,1151.6h216.1c1.7,0,3,1.3,3,3v26c0,1.7-1.3,3-3,3H39.1c-1.7,0-3-1.3-3-3v-26c0-1.5,1.4-3,3-3Z"/>
+      <path class="cls-14" d="M39.1,1055.6h216.1c1.7,0,3,1.3,3,3v26c0,1.7-1.3,3-3,3H39.1c-1.7,0-3-1.3-3-3v-26c0-1.5,1.4-3,3-3Z"/>
+      <path class="cls-1" d="M39.1,991.6h216.1c1.7,0,3,1.5,3,3.5v216.5c0,2-1.3,3.5-3,3.5H39.1c-1.7,0-3-1.5-3-3.5v-216.5c0-1.9,1.4-3.5,3-3.5Z"/>
+      <path class="cls-5" d="M46.6,999.2h90.2c1.7,0,3,1.3,3,3v10.6c0,1.7-1.3,3-3,3H46.6c-1.7,0-3-1.3-3-3v-10.6c0-1.6,1.4-3,3-3Z"/>
+      <text id="Boet_her" data-name="Boet her" class="cls-8" transform="translate(43.7 1014.2)"><tspan x="0" y="0">Boet her </tspan></text>
+      <path class="cls-5" d="M47.2,1031.4h117.9c1.7,0,3,1.3,3,3v10.6c0,1.7-1.3,3-3,3H47.2c-1.7,0-3-1.3-3-3v-10.6c0-1.6,1.4-3,3-3Z"/>
+      <text id="Overnattet_her" data-name="Overnattet her" class="cls-8" transform="translate(44.2 1046.3)"><tspan x="0" y="0">Overnattet her</tspan></text>
+      <path class="cls-5" d="M47.6,1063.4h117.9c1.7,0,3,1.3,3,3v10.6c0,1.7-1.3,3-3,3H47.6c-1.7,0-3-1.3-3-3v-10.6c0-1.5,1.4-3,3-3Z"/>
+      <text id="Besøgt_her" data-name="Besøgt her" class="cls-8" transform="translate(44.7 1078.3)"><tspan x="0" y="0">Besøgt her </tspan></text>
+      <path class="cls-5" d="M46.6,1095.4h117.9c1.7,0,3,1.3,3,3v10.6c0,1.7-1.3,3-3,3H46.6c-1.7,0-3-1.3-3-3v-10.6c0-1.5,1.4-3,3-3Z"/>
+      <text class="cls-8" transform="translate(43.7 1110.3)"><tspan x="0" y="0">Alighted here </tspan></text>
+      <path class="cls-5" d="M47.6,1127.4h117.9c1.7,0,3,1.3,3,3v10.6c0,1.7-1.3,3-3,3H47.6c-1.7,0-3-1.3-3-3v-10.6c0-1.5,1.4-3,3-3Z"/>
+      <text class="cls-8" transform="translate(44.7 1142.3)"><tspan x="0" y="0">Passed here </tspan></text>
+      <path class="cls-5" d="M47.6,1159.4h165.5c1.7,0,3,1.3,3,3v10.6c0,1.7-1.3,3-3,3H47.6c-1.7,0-3-1.3-3-3v-10.6c0-1.5,1.4-3,3-3Z"/>
+      <text class="cls-8" transform="translate(44.7 1174.3)"><tspan x="0" y="0">Want to be here </tspan></text>
+      <path class="cls-5" d="M48,1189.7h165.5c1.7,0,3,1.3,3,3v10.6c0,1.7-1.3,3-3,3H48c-1.7,0-3-1.3-3-3v-10.6c0-1.6,1.4-3,3-3Z"/>
+      <text class="cls-8" transform="translate(45.1 1204.6)"><tspan x="0" y="0">Never been here </tspan></text>
+      <path class="cls-5" d="M192.9,1189.1h53.4c1.7,0,3,1.3,3,3v10.6c0,1.7-1.3,3-3,3h-53.4c-1.7,0-3-1.3-3-3v-10.6c0-1.5,1.4-3,3-3Z"/>
+      <text class="cls-8" transform="translate(216.6 1204)"><tspan x="0" y="0">0 pt </tspan></text>
+      <path class="cls-5" d="M191.5,999.8h53.4c1.7,0,3,1.3,3,3v10.6c0,1.7-1.3,3-3,3h-53.4c-1.7,0-3-1.3-3-3v-10.6c0-1.6,1.4-3,3-3Z"/>
+      <text class="cls-8" transform="translate(215.2 1014.7)"><tspan x="0" y="0">5 pt </tspan></text>
+      <path class="cls-5" d="M191.5,1030.8h53.4c1.7,0,3,1.3,3,3v10.6c0,1.7-1.3,3-3,3h-53.4c-1.7,0-3-1.3-3-3v-10.6c0-1.6,1.4-3,3-3Z"/>
+      <text class="cls-8" transform="translate(215.2 1045.7)"><tspan x="0" y="0">4 pt </tspan></text>
+      <path class="cls-5" d="M192.5,1062.9h53.4c1.7,0,3,1.3,3,3v10.6c0,1.7-1.3,3-3,3h-53.4c-1.7,0-3-1.3-3-3v-10.6c0-1.7,1.4-3,3-3Z"/>
+      <text class="cls-8" transform="translate(216.2 1077.7)"><tspan x="0" y="0">3 pt </tspan></text>
+      <path class="cls-5" d="M192.5,1094.9h53.4c1.7,0,3,1.3,3,3v10.6c0,1.7-1.3,3-3,3h-53.4c-1.7,0-3-1.3-3-3v-10.6c0-1.7,1.4-3,3-3Z"/>
+      <text class="cls-8" transform="translate(216.2 1109.7)"><tspan x="0" y="0">2 pt </tspan></text>
+      <path class="cls-5" d="M192.5,1126.9h53.4c1.7,0,3,1.3,3,3v10.6c0,1.7-1.3,3-3,3h-53.4c-1.7,0-3-1.3-3-3v-10.6c0-1.7,1.4-3,3-3Z"/>
+      <text class="cls-8" transform="translate(216.2 1141.7)"><tspan x="0" y="0">1 pt </tspan></text>
+      <path class="cls-5" d="M192.5,1158.9h53.4c1.7,0,3,1.3,3,3v10.6c0,1.7-1.3,3-3,3h-53.4c-1.7,0-3-1.3-3-3v-10.6c0-1.7,1.4-3,3-3Z"/>
+      <text class="cls-8" transform="translate(216.2 1173.7)"><tspan x="0" y="0">0 pt </tspan></text>
+    </g>
+    <text id="DK_Level_0" data-name="DK Level 0" class="cls-9" transform="translate(86.8 154.5)"><tspan x="0" y="0">DK Level 0</tspan></text>
+    <g id="Labels">
+      <text class="cls-7" transform="translate(603 747.5)"><tspan x="0" y="0">Horsens</tspan></text>
+      <text class="cls-7" transform="translate(501.9 724)"><tspan x="0" y="0">Ikast.</tspan></text>
+      <text class="cls-7" transform="translate(712.4 228.5)"><tspan x="0" y="0">Freder.</tspan></text>
+      <text class="cls-10" transform="translate(909 271.3)"><tspan x="0" y="0">Læsø</tspan></text>
+      <text class="cls-11" transform="translate(1343.5 784)"><tspan x="0" y="0">Bornholm</tspan></text>
+      <text class="cls-11" transform="translate(927.3 1163.9)"><tspan x="0" y="0">Lolland</tspan></text>
+      <text class="cls-11" transform="translate(518.2 556.2)"><tspan x="0" y="0">Viborg</tspan></text>
+      <text class="cls-11" transform="translate(390.4 340.4)"><tspan x="0" y="0">Thisted</tspan></text>
+      <text class="cls-7" transform="translate(295.4 528.6)"><tspan x="0" y="0">Lemvig</tspan></text>
+      <text class="cls-10" transform="translate(809.3 733.6)"><tspan x="0" y="0">Samsø</tspan></text>
+      <text class="cls-11" transform="translate(387.9 643.4)"><tspan x="0" y="0">Herning</tspan></text>
+      <text class="cls-10" transform="translate(751.2 548.9)"><tspan x="0" y="0">Norddjurs</tspan></text>
+      <text class="cls-11" transform="translate(406.9 1059)"><tspan x="0" y="0">Tønder</tspan></text>
+      <text class="cls-11" transform="translate(282 960.5)"><tspan x="0" y="0">Fanø</tspan></text>
+      <text class="cls-7" transform="translate(1110.8 690)"><tspan x="0" y="0">Gribs.</tspan></text>
+      <text class="cls-7" transform="translate(630 361.5)"><tspan x="0" y="0">Aalborg</tspan></text>
+      <text class="cls-7" transform="translate(498.1 312.7)"><tspan x="0" y="0">Jammerbugt</tspan></text>
+      <text class="cls-11" transform="translate(636.5 188.8)"><tspan x="0" y="0">Hjørring</tspan></text>
+      <text class="cls-7" transform="translate(338.4 691)"><tspan x="0" y="0">Ringkøb.-</tspan></text>
+      <text class="cls-7" transform="translate(338.4 709)"><tspan x="0" y="0">skjern</tspan></text>
+      <text class="cls-7" transform="translate(512.2 411.2)"><tspan x="0" y="0">Vesthim.</tspan></text>
+      <text class="cls-7" transform="translate(726.4 592.4)"><tspan x="0" y="0">Syddjurs</tspan></text>
+      <text class="cls-10" transform="translate(604 413.3)"><tspan x="0" y="0">Rebild</tspan></text>
+      <text class="cls-7" transform="translate(628.9 459.4)"><tspan x="0" y="0">Mariager-</tspan></text>
+      <text class="cls-7" transform="translate(628.9 477.4)"><tspan x="0" y="0">fjord</tspan></text>
+      <text class="cls-10" transform="translate(649.3 529.6)"><tspan x="0" y="0">Randers</tspan></text>
+      <text class="cls-11" transform="translate(1089.7 972.4)"><tspan x="0" y="0">Faxe</tspan></text>
+      <text class="cls-7" transform="translate(643.4 256.8) rotate(19.8)"><tspan x="0" y="0">Brønderslev</tspan></text>
+      <text class="cls-7" transform="translate(357.9 908.1)"><tspan x="0" y="0">Esbjerg</tspan></text>
+      <text class="cls-11" transform="translate(500.8 1001.2)"><tspan x="0" y="0">Haderslev</tspan></text>
+      <text class="cls-10" transform="translate(487.4 1097.4)"><tspan x="0" y="0">Aabenraa</tspan></text>
+      <text class="cls-7" transform="translate(578.7 1116.6)"><tspan x="0" y="0">Sønd.</tspan></text>
+      <text class="cls-7" transform="translate(730.3 946.2)"><tspan x="0" y="0">Oden.</tspan></text>
+      <text class="cls-7" transform="translate(441.3 468.3)"><tspan x="0" y="0">Skive</tspan></text>
+      <text class="cls-7" transform="translate(328 595.8)"><tspan x="0" y="0">Holstebro</tspan></text>
+      <text class="cls-7" transform="translate(543.4 641.6)"><tspan x="0" y="0">Silkeborg</tspan></text>
+      <text class="cls-7" transform="translate(675.2 658.5)"><tspan x="0" y="0">Aar.</tspan></text>
+      <text class="cls-7" transform="translate(362.5 548.9)"><tspan x="0" y="0">Stru.</tspan></text>
+      <text class="cls-7" transform="translate(618.5 603)"><tspan x="0" y="0">Farvskov</tspan></text>
+      <text class="cls-7" transform="translate(617.5 692.7)"><tspan x="0" y="0">Skander.</tspan></text>
+      <text class="cls-7" transform="translate(686.2 744.5)"><tspan x="0" y="0">Odd.</tspan></text>
+      <text class="cls-11" transform="translate(326.2 833)"><tspan x="0" y="0">Varde</tspan></text>
+      <text class="cls-11" transform="translate(517.2 810.5)"><tspan x="0" y="0">Vejle</tspan></text>
+      <text class="cls-7" transform="translate(429.9 814)"><tspan x="0" y="0">Billund</tspan></text>
+      <text class="cls-7" transform="translate(525 926.2)"><tspan x="0" y="0">Kolding</tspan></text>
+      <text class="cls-11" transform="translate(452.3 899.5)"><tspan x="0" y="0">Vejen</tspan></text>
+      <text class="cls-7" transform="translate(607 808.5)"><tspan x="0" y="0">Hedenst.</tspan></text>
+      <text class="cls-7" transform="translate(591.8 884.3)"><tspan x="0" y="0">Fre.</tspan></text>
+      <text class="cls-7" transform="translate(633.4 921.9)"><tspan x="0" y="0">M.fart</tspan></text>
+      <text class="cls-7" transform="translate(696.4 896.1)"><tspan x="0" y="0">Nordfyn</tspan></text>
+      <text class="cls-7" transform="translate(662.4 973.6)"><tspan x="0" y="0">Assens</tspan></text>
+      <text class="cls-7" transform="translate(793 930.2)"><tspan x="0" y="0">Ke.</tspan></text>
+      <text class="cls-7" transform="translate(809.3 986.8)"><tspan x="0" y="0">Nyb.</tspan></text>
+      <text class="cls-7" transform="translate(932.3 960.5)"><tspan x="0" y="0">Slag.</tspan></text>
+      <text class="cls-7" transform="translate(779.5 1042.7)"><tspan x="0" y="0">Svend.</tspan></text>
+      <text class="cls-7" transform="translate(723.4 997.8)"><tspan x="0" y="0">Faaborg-</tspan></text>
+      <text class="cls-7" transform="translate(723.4 1015.8)"><tspan x="0" y="0">Midtfyn</tspan></text>
+      <text class="cls-10" transform="translate(715.1 1157.5)"><tspan x="0" y="0">Ærø</tspan></text>
+      <text class="cls-10" transform="translate(773.8 1206)"><tspan x="0" y="0">Langeland</tspan></text>
+      <text class="cls-7" transform="translate(990.4 970.2)"><tspan x="0" y="0">Næstved</tspan></text>
+      <text class="cls-7" transform="translate(975.1 841.6)"><tspan x="0" y="0">Holbæk</tspan></text>
+      <text class="cls-7" transform="translate(1031.4 908.1)"><tspan x="0" y="0">Ring.</tspan></text>
+      <text class="cls-7" transform="translate(1089.7 910.3)"><tspan x="0" y="0">Køge</tspan></text>
+      <text class="cls-7" transform="translate(1157.9 956.7)"><tspan x="0" y="0">Ste.</tspan></text>
+      <text class="cls-7" transform="translate(1122.3 879.2)"><tspan x="0" y="0">S.</tspan></text>
+      <text class="cls-7" transform="translate(1075.4 1136.9)"><tspan x="0" y="0">Guld.</tspan></text>
+      <text class="cls-7" transform="translate(1075.4 1055.6)"><tspan x="0" y="0">Vord.</tspan></text>
+      <text class="cls-7" transform="translate(1121.3 786)"><tspan x="0" y="0">Eg.</tspan></text>
+      <text class="cls-7" transform="translate(1117.8 736.8)"><tspan x="0" y="0">Hille.</tspan></text>
+      <text class="cls-7" transform="translate(1174.6 689.9)"><tspan x="0" y="0">Hel.</tspan></text>
+      <text class="cls-7" transform="translate(1171.5 725.9)"><tspan x="0" y="0">Fr.</tspan></text>
+      <text class="cls-7" transform="translate(985.5 883.3)"><tspan x="0" y="0">Sor.</tspan></text>
+      <text class="cls-7" transform="translate(893.5 849.5)"><tspan x="0" y="0">Kallund.</tspan></text>
+      <text class="cls-7" transform="translate(394.4 430.4)"><tspan x="0" y="0">Mor.</tspan></text>
+      <text class="cls-7" transform="translate(1077.6 715.1)"><tspan x="0" y="0">H.</tspan></text>
+      <text class="cls-7" transform="translate(1069.8 792.3)"><tspan x="0" y="0">Fr.</tspan></text>
+      <text class="cls-7" transform="translate(973.1 785)"><tspan x="0" y="0">Ods.</tspan></text>
+      <text class="cls-7" transform="translate(1361.6 314.7)"><tspan x="0" y="0">KBH</tspan></text>
+      <text class="cls-7" transform="translate(1455.2 451.2)"><tspan x="0" y="0">Dra.</tspan></text>
+      <text class="cls-7" transform="translate(1274 389.6)"><tspan x="0" y="0">Brøn.</tspan></text>
+      <text class="cls-7" transform="translate(1285.2 102.2)"><tspan x="0" y="0">Hørsholm</tspan></text>
+      <text class="cls-10" transform="translate(1136.9 369.2)"><tspan x="0" y="0">Høje-</tspan></text>
+      <text class="cls-10" transform="translate(1136.9 388.4)"><tspan x="0" y="0">Taastrup</tspan></text>
+      <text class="cls-11" transform="translate(1145.9 478.1)"><tspan x="0" y="0">Greve</tspan></text>
+      <text class="cls-7" transform="translate(1326.6 214.6)"><tspan x="0" y="0">Lyngby.</tspan></text>
+      <text class="cls-7" transform="translate(1298.8 162.2)"><tspan x="0" y="0">Rudersdal</tspan></text>
+      <text class="cls-7" transform="translate(1198.1 425.6)"><tspan x="0" y="0">Ishøj</tspan></text>
+      <text class="cls-7" transform="translate(1174.8 154.5)"><tspan x="0" y="0">Allerød</tspan></text>
+      <text class="cls-7" transform="translate(1219.4 238.4)"><tspan x="0" y="0">Furesø</tspan></text>
+      <text class="cls-7" transform="translate(1355.6 262.7)"><tspan x="0" y="0">Gent.</tspan></text>
+      <text class="cls-7" transform="translate(1354.6 351.1)"><tspan x="0" y="0">Fr.</tspan></text>
+      <text class="cls-7" transform="translate(1230.2 347.1)"><tspan x="0" y="0">Alb.</tspan></text>
+      <text class="cls-7" transform="translate(1393.4 451.2)"><tspan x="0" y="0">Tårn.</tspan></text>
+      <text class="cls-7" transform="translate(1311.2 415.6)"><tspan x="0" y="0">Hvid.</tspan></text>
+      <text class="cls-7" transform="translate(1246.5 407.7)"><tspan x="0" y="0">Va.</tspan></text>
+      <text class="cls-7" transform="translate(1228.2 295.8)"><tspan x="0" y="0">Baller.</tspan></text>
+      <text class="cls-7" transform="translate(1302.4 356)"><tspan x="0" y="0">Rø.</tspan></text>
+      <text class="cls-7" transform="translate(1287 290.3)"><tspan x="0" y="0">H.</tspan></text>
+      <text class="cls-7" transform="translate(1313 286.7)"><tspan x="0" y="0">Glad.</tspan></text>
+      <text class="cls-7" transform="translate(1271.3 334.6)"><tspan x="0" y="0">Gl.</tspan></text>
+      <text class="cls-7" transform="translate(1114.4 812.1)"><tspan x="0" y="0">Ro.</tspan></text>
+      <text class="cls-7" transform="translate(1061.1 848.5)"><tspan x="0" y="0">Lej.</tspan></text>
+    </g>
+    <g id="Frames">
+      <rect class="cls-1" x="1081.3" y="30.2" width="509.1" height="509.1"/>
+      <rect class="cls-1" x="1331.7" y="539.3" width="258.7" height="258.7"/>
+    </g>
+  </g>
+</svg>
